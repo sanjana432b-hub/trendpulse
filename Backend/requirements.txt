@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+transformers
+torch
+langdetect
+pyjwt
+openpyxl
+python-multipart
